@@ -1,0 +1,925 @@
+{
+  "schema_version": 1,
+  "model": "wan",
+  "method": "paro_selected",
+  "selection_top_p": 0.95,
+  "record_step": 10,
+  "grid": {
+    "frames": 21,
+    "height": 45,
+    "width": 80
+  },
+  "valid_tokens": 75600,
+  "block_size": 128,
+  "class_names": [
+    "FHW",
+    "FWH",
+    "HWF",
+    "HFW",
+    "WHF",
+    "WFH"
+  ],
+  "indexing": "zero_based",
+  "layers": {
+    "0": {
+      "permutations": [
+        "FHW",
+        "WHF",
+        "FHW",
+        "HWF",
+        "FHW",
+        "FHW",
+        "FWH",
+        "FWH",
+        "HWF",
+        "FHW",
+        "FHW",
+        "WFH"
+      ],
+      "class_ids": [
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        5
+      ]
+    },
+    "1": {
+      "permutations": [
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HFW"
+      ],
+      "class_ids": [
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        2,
+        2,
+        3
+      ]
+    },
+    "2": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FWH",
+        "HWF",
+        "HFW",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HFW"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        3,
+        2,
+        2,
+        0,
+        3
+      ]
+    },
+    "3": {
+      "permutations": [
+        "HFW",
+        "FHW",
+        "FHW",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "FWH",
+        "WHF",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        3,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        1,
+        4,
+        2,
+        2,
+        2
+      ]
+    },
+    "4": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FHW",
+        "HFW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        3,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    "5": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "FHW",
+        "FWH",
+        "FHW",
+        "HWF",
+        "HWF",
+        "WHF",
+        "FHW",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2,
+        2,
+        4,
+        0,
+        2
+      ]
+    },
+    "6": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "WHF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HFW"
+      ],
+      "class_ids": [
+        2,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "7": {
+      "permutations": [
+        "FHW",
+        "HWF",
+        "WHF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HFW",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        0,
+        2,
+        4,
+        2,
+        0,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    "8": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "FHW",
+        "HWF",
+        "FHW",
+        "HWF",
+        "FWH"
+      ],
+      "class_ids": [
+        2,
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2,
+        1
+      ]
+    },
+    "9": {
+      "permutations": [
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "FHW",
+        "FHW",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2
+      ]
+    },
+    "10": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FHW",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "11": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FWH",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2
+      ]
+    },
+    "12": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "FWH",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    "13": {
+      "permutations": [
+        "WHF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "14": {
+      "permutations": [
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FHW",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "FHW",
+        "HWF"
+      ],
+      "class_ids": [
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        2
+      ]
+    },
+    "15": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2
+      ]
+    },
+    "16": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FHW",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "17": {
+      "permutations": [
+        "FHW",
+        "FHW",
+        "HWF",
+        "WHF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "WHF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        0,
+        0,
+        2,
+        4,
+        2,
+        2,
+        0,
+        4,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "18": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "19": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "WHF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        4
+      ]
+    },
+    "20": {
+      "permutations": [
+        "HWF",
+        "HFW",
+        "FHW",
+        "HWF",
+        "HWF",
+        "WHF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "FHW",
+        "HWF",
+        "WHF"
+      ],
+      "class_ids": [
+        2,
+        3,
+        0,
+        2,
+        2,
+        4,
+        2,
+        0,
+        2,
+        0,
+        2,
+        4
+      ]
+    },
+    "21": {
+      "permutations": [
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HFW",
+        "FHW"
+      ],
+      "class_ids": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        3,
+        0
+      ]
+    },
+    "22": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "WHF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        4,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        0
+      ]
+    },
+    "23": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    "24": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "25": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FHW",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    "26": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FHW",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "27": {
+      "permutations": [
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FHW",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HFW"
+      ],
+      "class_ids": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        3
+      ]
+    },
+    "28": {
+      "permutations": [
+        "FWH",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "FHW",
+        "FHW",
+        "FHW",
+        "FWH",
+        "WHF",
+        "FHW",
+        "FWH"
+      ],
+      "class_ids": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        1
+      ]
+    },
+    "29": {
+      "permutations": [
+        "WFH",
+        "HWF",
+        "FWH",
+        "HWF",
+        "HWF",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HWF",
+        "HWF",
+        "FHW",
+        "HFW"
+      ],
+      "class_ids": [
+        5,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        0,
+        3
+      ]
+    }
+  }
+}
